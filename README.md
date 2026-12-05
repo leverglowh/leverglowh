@@ -2,15 +2,15 @@
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=leverglowh) ![Profile readme](https://github.com/leverglowh/leverglowh/workflows/Profile%20readme/badge.svg?branch=master)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4181%20hrs%2042%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4183%20hrs%2027%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                42 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.77 % 
-🌆 Daytime                179 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.07 % 
-🌃 Evening                286 commits         ██████░░░░░░░░░░░░░░░░░░░   25.67 % 
-🌙 Night                  607 commits         ██████████████░░░░░░░░░░░   54.49 % 
+🌞 Morning                42 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.78 % 
+🌆 Daytime                179 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.13 % 
+🌃 Evening                282 commits         ██████░░░░░░░░░░░░░░░░░░░   25.41 % 
+🌙 Night                  607 commits         ██████████████░░░░░░░░░░░   54.68 % 
 ```
 
 
@@ -18,11 +18,11 @@
 
 ```text
 💬 Programming Languages: 
-Typescript               2 hrs 14 mins       ██████████░░░░░░░░░░░░░░░   38.26 % 
-Vue                      1 hrs 50 mins       ████████░░░░░░░░░░░░░░░░░   31.63 % 
-Json                     0 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.42 % 
-Markdown                 0 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.22 % 
-Javascript               0 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
+Vue                      2 hrs 19 mins       █████████░░░░░░░░░░░░░░░░   36.67 % 
+Typescript               1 hrs 50 mins       ███████░░░░░░░░░░░░░░░░░░   29.23 % 
+Markdown                 1 hrs 18 mins       █████░░░░░░░░░░░░░░░░░░░░   20.66 % 
+Json                     0 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 % 
+CSV                      0 hrs 8 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -44,7 +44,7 @@ Bru                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 04/12/2026 03:13:41 UTC
+ Last Updated on 05/12/2026 10:44:17 UTC
 <!--END_SECTION:waka-->
 
 
