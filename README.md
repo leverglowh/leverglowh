@@ -2,15 +2,15 @@
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=leverglowh) ![Profile readme](https://github.com/leverglowh/leverglowh/workflows/Profile%20readme/badge.svg?branch=master)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4183%20hrs%2027%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4185%20hrs%203%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
 🌞 Morning                42 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.77 % 
-🌆 Daytime                179 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.07 % 
-🌃 Evening                286 commits         ██████░░░░░░░░░░░░░░░░░░░   25.67 % 
-🌙 Night                  607 commits         ██████████████░░░░░░░░░░░   54.49 % 
+🌆 Daytime                179 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.05 % 
+🌃 Evening                287 commits         ██████░░░░░░░░░░░░░░░░░░░   25.74 % 
+🌙 Night                  607 commits         ██████████████░░░░░░░░░░░   54.44 % 
 ```
 
 
@@ -18,11 +18,11 @@
 
 ```text
 💬 Programming Languages: 
-Vue                      2 hrs 15 mins       ██████████░░░░░░░░░░░░░░░   41.99 % 
-Typescript               1 hrs 40 mins       ████████░░░░░░░░░░░░░░░░░   31.00 % 
-Markdown                 0 hrs 54 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.88 % 
-Json                     0 hrs 24 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.54 % 
-CSV                      0 hrs 5 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
+Vue                      1 hrs 31 mins       █████████░░░░░░░░░░░░░░░░   35.99 % 
+Typescript               1 hrs 9 mins        ███████░░░░░░░░░░░░░░░░░░   27.51 % 
+Markdown                 0 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   19.10 % 
+TSX                      0 hrs 13 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.20 % 
+Json                     0 hrs 12 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.60 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -44,7 +44,7 @@ Bru                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 13:15:26 UTC
+ Last Updated on 09/12/2026 14:54:39 UTC
 <!--END_SECTION:waka-->
 
 
