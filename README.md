@@ -7,10 +7,10 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                42 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.71 % 
-🌆 Daytime                179 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.80 % 
-🌃 Evening                305 commits         ███████░░░░░░░░░░░░░░░░░░   26.92 % 
-🌙 Night                  607 commits         █████████████░░░░░░░░░░░░   53.57 % 
+🌞 Morning                42 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.76 % 
+🌆 Daytime                179 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.03 % 
+🌃 Evening                289 commits         ██████░░░░░░░░░░░░░░░░░░░   25.87 % 
+🌙 Night                  607 commits         ██████████████░░░░░░░░░░░   54.34 % 
 ```
 
 
@@ -18,11 +18,11 @@
 
 ```text
 💬 Programming Languages: 
-Typescript               1 hrs 27 mins       ███████░░░░░░░░░░░░░░░░░░   27.37 % 
-Vue                      1 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   21.20 % 
-TSX                      1 hrs 0 mins        █████░░░░░░░░░░░░░░░░░░░░   18.71 % 
-Json                     0 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.26 % 
-Bash                     0 hrs 20 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.43 % 
+Typescript               1 hrs 4 mins        ██████░░░░░░░░░░░░░░░░░░░   23.26 % 
+TSX                      1 hrs 0 mins        █████░░░░░░░░░░░░░░░░░░░░   21.63 % 
+Vue                      0 hrs 50 mins       █████░░░░░░░░░░░░░░░░░░░░   18.10 % 
+Json                     0 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.66 % 
+Bash                     0 hrs 20 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.44 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -44,7 +44,7 @@ Bru                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 23/12/2026 08:49:56 UTC
+ Last Updated on 24/12/2026 08:54:10 UTC
 <!--END_SECTION:waka-->
 
 
